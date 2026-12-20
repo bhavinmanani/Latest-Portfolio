@@ -3,7 +3,7 @@
 Personal portfolio: frontend development, software testing and data analytics.
 Plain HTML, CSS and JavaScript, built with [Vite](https://vite.dev) and published on GitHub Pages.
 
-- English: `/` · German: `/de/`
+- Live: https://bhavinmanani.github.io/Latest-Portfolio/ (English) · [`/de/`](https://bhavinmanani.github.io/Latest-Portfolio/de/) (German)
 - Design concept and decisions: [`docs/01-research-and-design-concept.md`](docs/01-research-and-design-concept.md)
 
 ## Run it locally
@@ -12,7 +12,7 @@ Needs [Node.js](https://nodejs.org) 20.19 or newer.
 
 ```bash
 npm install      # once: installs Vite
-npm run dev      # local server with live reload, usually http://localhost:5173
+npm run dev      # local server with live reload: http://localhost:5173/Latest-Portfolio/
 npm run build    # builds the final site into dist/
 npm run preview  # serves dist/ to check the build
 ```
@@ -22,8 +22,8 @@ npm run preview  # serves dist/ to check the build
 ```
 index.html              English homepage
 de/index.html           German homepage (same structure, same section ids)
-404.html                "Page not found"; also forwards old /en/… links from the v1 site
-vite.config.js          tells Vite to build all three pages
+404.html                "Page not found"
+vite.config.js          base path (/Latest-Portfolio/) and the three pages to build
 
 css/main.css            imports every other CSS file, in order
 css/base/               fonts, design tokens (colours, sizes), reset, typography
@@ -43,12 +43,19 @@ js/modules/lang.js      EN ↔ DE switch keeps your place on the page
 
 assets/fonts/           IBM Plex, self-hosted (no Google Fonts request)
 assets/img/             profile photo in AVIF, WebP and JPEG (160 and 320 px)
-public/                 copied as-is: favicon, share image, robots.txt, sitemap, /en/ redirect, cv/
+public/                 copied as-is: favicon, share image, sitemap, cv/
 branding/               LinkedIn banner and share-image sources (render-banner.sh)
 .github/workflows/      automatic deployment to GitHub Pages
 ```
 
 The page works without JavaScript: all content is in the HTML, and the scripts only add interaction.
+
+## Links and the base path
+
+The site lives in a sub-folder, `/Latest-Portfolio/`, set once as `base` in `vite.config.js`.
+Vite adds that prefix to scripts, styles, images and fonts automatically.
+For ordinary links in the HTML, write `%BASE_URL%` instead of `/`, for example `href="%BASE_URL%de/"`;
+Vite replaces it with `/Latest-Portfolio/` in both `npm run dev` and the build.
 
 ## Changing text
 
@@ -69,9 +76,11 @@ Search the HTML for `TODO`:
 
 The workflow in `.github/workflows/deploy.yml` builds and publishes the site on every push to `main`.
 
-1. Push this project to the repository that GitHub Pages serves (for `bhavinmanani.github.io` that is the repository with that name).
-2. On GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-3. Push to `main`. The **Actions** tab shows the build; the site updates in about a minute.
+1. One-time: on GitHub open **Settings → Pages → Build and deployment** and set **Source** to **GitHub Actions**.
+2. Push to `main` (or open **Actions → Deploy to GitHub Pages → Run workflow**).
+3. The site appears at https://bhavinmanani.github.io/Latest-Portfolio/ about a minute later.
+
+The v1 portfolio stays at https://bhavinmanani.github.io/ — this repository doesn't change it.
 
 ## Checks run on this version
 
