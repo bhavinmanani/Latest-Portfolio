@@ -1,0 +1,74 @@
+/* Base text styles for the whole site. */
+body {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  color: var(--text);
+  background: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--heading);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  text-wrap: balance; /* evens out line lengths in headings */
+}
+
+h2 {
+  font-size: var(--step-h2);
+  line-height: 1.1;
+}
+
+h3 {
+  font-size: var(--step-h3);
+  line-height: 1.25;
+}
+
+h4 {
+  font-size: 1rem;
+  letter-spacing: 0;
+}
+
+p {
+  text-wrap: pretty; /* avoids a single word on the last line */
+}
+
+a {
+  color: inherit;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+code,
+pre {
+  font-family: var(--font-mono);
+}
+
+strong {
+  font-weight: 600;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--ink);
+}
+
+/* Visible focus ring for keyboard users only */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Small coloured label above section headings */
+.eyebrow {
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 12px;
+  transition: color 0.3s;
+}

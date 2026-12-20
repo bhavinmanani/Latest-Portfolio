@@ -1,0 +1,64 @@
+/*
+  Design tokens: every colour, font and size the site uses, in one place.
+  Change a value here and it changes everywhere.
+  Contrast ratios are measured against --ink (the page background).
+*/
+:root {
+  /* Surfaces, darkest to lightest */
+  --ink: #05070d;          /* page background */
+  --band: #090c14;         /* alternating section background */
+  --surface: #0d111b;      /* cards */
+  --raised: #151a27;       /* chips, inner boxes */
+  --line-soft: #151a27;
+  --line: #1e2433;
+  --line-strong: #2c3346;
+  --dot: #161b28;          /* dot-grid background */
+  --dot-strong: #232a3a;
+
+  /* Text */
+  --heading: #f4f6fb;
+  --text: #e8ebf4;         /* 16.7:1 */
+  --soft: #c9cede;
+  --body: #b9bfce;         /* 10.9:1 */
+  --muted: #a2a9bc;        /* 8.6:1 */
+  --learning-border: #687089;
+
+  /* The three lenses */
+  --build: #6f9bf2;        /* blue,  7.4:1 */
+  --test: #d4ff24;         /* lime, 17.4:1, used sparingly */
+  --data: #ff8f6b;         /* coral, 9.0:1 */
+  --data-dim: #9c6a5a;
+  --code-keyword: #c792ea;
+
+  /* The page accent follows the selected hero lens (see below) */
+  --accent: var(--build);
+  --glow: rgba(111, 155, 242, 0.18);
+
+  /* Type */
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --step-h1: clamp(2.375rem, 1.6rem + 2.6vw, 3.625rem);  /* 38px → 58px */
+  --step-h2: clamp(1.875rem, 1.4rem + 1.6vw, 2.75rem);   /* 30px → 44px */
+  --step-h3: 1.375rem;
+
+  /* Layout */
+  --max: 1240px;
+  --gutter: max(5vw, 16px);
+  --section-y: clamp(4rem, 8vw, 7.5rem);
+  --header-h: 68px;
+  --radius-m: 14px;
+  --radius-l: 20px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+/* JavaScript sets data-lens on <html> when a hero tab is chosen */
+:root[data-lens="test"] { --accent: var(--test); --glow: rgba(212, 255, 36, 0.11); }
+:root[data-lens="data"] { --accent: var(--data); --glow: rgba(255, 143, 107, 0.15); }
+
+/*
+  Any element with data-lens gets its own colour (--lens) and card tint (--tint).
+  ^= means "starts with", so data-lens="build data" uses the build colour.
+*/
+[data-lens^="build"] { --lens: var(--build); --tint: #13203f; }
+[data-lens^="test"]  { --lens: var(--test);  --tint: #1e2610; }
+[data-lens^="data"]  { --lens: var(--data);  --tint: #2a1a16; }

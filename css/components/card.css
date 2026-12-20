@@ -1,0 +1,6 @@
+/* The shared card surface used by skills, projects and research. */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}

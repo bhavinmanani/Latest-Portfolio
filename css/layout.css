@@ -1,0 +1,50 @@
+/*
+  Page layout.
+  Each section's background spans the full width, but its content stays within --max.
+  The padding trick: on a wide screen (100% - --max) / 2 is bigger than the gutter,
+  so the padding grows and the content stays centred. On a small screen the gutter wins.
+*/
+.nav,
+.hero,
+.facts-section,
+.section,
+.contact,
+.site-footer,
+.not-found {
+  padding-inline: max(var(--gutter), (100% - var(--max)) / 2);
+}
+
+.section {
+  display: grid;
+  gap: clamp(28px, 3vw, 40px);
+  padding-block: var(--section-y);
+}
+
+.section--band {
+  background: var(--band);
+  border-block: 1px solid var(--line-soft);
+}
+
+.section-head {
+  max-width: 46rem;
+}
+
+/* heading on the left, legend or filter on the right */
+.section-head--split {
+  max-width: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* About and Experience: heading column + content column on wide screens */
+@media (min-width: 960px) {
+  .about,
+  .experience {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+    gap: 56px;
+    align-items: start;
+  }
+}
