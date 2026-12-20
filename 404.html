@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" data-lens="build">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found · Seite nicht gefunden — Bhavin Manani</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#05070d">
+  <meta name="color-scheme" content="dark">
+  <!--
+    GitHub Pages shows this page for any address that doesn't exist.
+    Old links from the v1 site started with /en/ (for example /en/projects/).
+    Those pages no longer exist, so send visitors to the new English homepage instead.
+  -->
+  <script>
+    if (location.pathname.startsWith('/en/')) location.replace('/' + location.hash);
+  </script>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+  <main class="not-found">
+    <p class="not-found__code">404</p>
+    <h1>This page doesn't exist.</h1>
+    <p>The link may be old or mistyped.</p>
+    <p lang="de">Diese Seite gibt es nicht. Der Link ist vielleicht veraltet oder falsch geschrieben.</p>
+    <div class="not-found__links">
+      <a class="button button--primary" href="/">Go to the homepage</a>
+      <a class="button button--secondary" href="/de/" lang="de">Zur Startseite</a>
+    </div>
+  </main>
+</body>
+</html>
