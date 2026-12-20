@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en" data-lens="build">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bhavin Manani — Frontend, Software Testing &amp; Data Analytics</title>
+  <meta name="description" content="M.Sc. Web and Data Science student at Universität Koblenz. Frontend development, software testing and data analytics. Open to working student roles, internships, a Master's thesis and junior positions worldwide.">
+  <meta name="author" content="Bhavin Manani">
+  <meta name="theme-color" content="#05070d">
+  <meta name="color-scheme" content="dark">
+
+  <!-- Tells CSS that JavaScript is running (used for the mobile menu and scroll reveals) -->
+  <script>document.documentElement.classList.add('js');</script>
+
+  <!-- Canonical and language links -->
+  <link rel="canonical" href="https://bhavinmanani.github.io/">
+  <link rel="alternate" hreflang="en" href="https://bhavinmanani.github.io/">
+  <link rel="alternate" hreflang="de" href="https://bhavinmanani.github.io/de/">
+  <link rel="alternate" hreflang="x-default" href="https://bhavinmanani.github.io/">
+
+  <!-- Open Graph and Twitter cards (preview when the link is shared) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Bhavin Manani">
+  <meta property="og:title" content="Bhavin Manani — Frontend, Software Testing &amp; Data Analytics">
+  <meta property="og:description" content="M.Sc. Web and Data Science student at Universität Koblenz. Frontend development, software testing and data analytics. Open to working student roles, internships, a Master's thesis and junior positions worldwide.">
+  <meta property="og:url" content="https://bhavinmanani.github.io/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:image" content="https://bhavinmanani.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Bhavin Manani — I build web interfaces, test that they work, and read the data they produce.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Structured data: helps search engines understand who this page is about -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Bhavin Manani",
+    "url": "https://bhavinmanani.github.io/",
+    "image": "https://bhavinmanani.github.io/og-image.png",
+    "description": "M.Sc. Web and Data Science student working across frontend development, software testing and data analytics.",
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "Universität Koblenz" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "P P Savani University" },
+    "knowsLanguage": ["en", "de"],
+    "knowsAbout": ["Frontend development", "Software testing", "Data analytics"]
+  }
+  </script>
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/main.css">
+  <script type="module" src="/js/main.js"></script>
+</head>
+<body>
+  <!-- Skip link -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a class="nav__brand" href="#top">
+        <span class="nav__monogram" aria-hidden="true">BM</span>
+        Bhavin Manani
+      </a>
+
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+        <span class="nav__toggle-icon" aria-hidden="true"></span>
+        <span class="nav__toggle-label">Menu</span>
+      </button>
+
+      <div class="nav__panel" id="site-menu">
+        <ul class="nav__menu">
+          <li><a class="nav__link" href="#about">About</a></li>
+          <li><a class="nav__link" href="#skills">Skills</a></li>
+          <li><a class="nav__link" href="#projects">Projects</a></li>
+          <li><a class="nav__link" href="#research">Research</a></li>
+          <li><a class="nav__link" href="#experience">Experience</a></li>
+          <li><a class="nav__link" href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav__lang" role="group" aria-label="Language">
+          <ul class="nav__lang-list">
+            <li><a href="/" lang="en" hreflang="en" aria-current="page" data-lang-link>EN<span class="visually-hidden"> English</span></a></li>
+            <li><a href="/de/" lang="de" hreflang="de" data-lang-link>DE<span class="visually-hidden"> Deutsch</span></a></li>
+          </ul>
+        </div>
+
+        <a class="button button--secondary button--small nav__cv" href="/cv/Bhavin-Manani-CV-EN.pdf" download>Download CV</a>
+        <!-- TODO: add the PDF to public/cv/ -->
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <canvas class="hero__field" aria-hidden="true"></canvas>
+      <div class="hero__glow" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+        <div class="hero__content">
+          <div class="hero__identity">
+            <picture>
+              <source type="image/avif" srcset="/assets/img/profile-160.avif 160w, /assets/img/profile-320.avif 320w" sizes="72px">
+              <source type="image/webp" srcset="/assets/img/profile-160.webp 160w, /assets/img/profile-320.webp 320w" sizes="72px">
+              <img class="hero__photo" src="/assets/img/profile-160.jpg" srcset="/assets/img/profile-160.jpg 160w, /assets/img/profile-320.jpg 320w" sizes="72px" alt="Portrait of Bhavin Manani" width="72" height="72" decoding="async" fetchpriority="high">
+            </picture>
+            <div class="hero__identity-text">
+              <p class="hero__name">Bhavin Manani</p>
+              <p class="hero__degree">M.Sc. Web and Data Science · Universität Koblenz</p>
+            </div>
+          </div>
+
+          <h1 class="hero__title" id="hero-title">I build web interfaces, test that they <mark class="hero__mark">work</mark>, and read the <mark class="hero__mark">data</mark> they produce.</h1>
+
+          <p class="hero__intro">M.Sc. student in Web and Data Science at Universität Koblenz, working across frontend development, software testing and data analytics. Open to working student roles, internships, a Master's thesis and junior positions — anywhere in the world.</p>
+
+          <div class="hero__actions">
+            <a class="button button--primary" href="#projects">
+              View projects
+              <svg class="button__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a class="button button--secondary" href="/cv/Bhavin-Manani-CV-EN.pdf" download>Download CV</a>
+          </div>
+
+          <p class="hero__availability">
+            <span class="status-dot" aria-hidden="true"></span>
+            Available now · open to roles worldwide — on-site, hybrid or remote
+          </p>
+        </div>
+
+        <div class="lens">
+          <div class="lens__bar">
+            <span class="lens__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <div class="lens__tabs" role="tablist" aria-label="Work lens">
+              <button class="lens__tab" id="tab-build" type="button" role="tab" aria-selected="true" aria-controls="panel-build" data-lens="build" data-file="ProjectCard.jsx">Build</button>
+              <button class="lens__tab" id="tab-test" type="button" role="tab" aria-selected="false" aria-controls="panel-test" tabindex="-1" data-lens="test" data-file="ContactFormTests.cs">Test</button>
+              <button class="lens__tab" id="tab-analyze" type="button" role="tab" aria-selected="false" aria-controls="panel-analyze" tabindex="-1" data-lens="data" data-file="sales_by_channel.sql">Analyze</button>
+            </div>
+            <p class="lens__filename" aria-hidden="true">ProjectCard.jsx</p>
+          </div>
+
+          <div class="lens__panel" id="panel-build" role="tabpanel" aria-labelledby="tab-build" tabindex="0">
+            <pre class="code"><code><span class="tok-k">export function</span> <span class="tok-f">ProjectCard</span>({ title, stack }) {
+  <span class="tok-k">return</span> (
+    &lt;<span class="tok-t">article</span> className=<span class="tok-s">"card"</span>&gt;
+      &lt;<span class="tok-t">h3</span>&gt;{title}&lt;/<span class="tok-t">h3</span>&gt;
+      &lt;<span class="tok-t">ul</span>&gt;{stack.map(s =&gt; &lt;<span class="tok-t">li</span>&gt;{s}&lt;/<span class="tok-t">li</span>&gt;)}&lt;/<span class="tok-t">ul</span>&gt;
+    &lt;/<span class="tok-t">article</span>&gt;
+  );
+}</code></pre>
+            <div class="lens__devices" aria-hidden="true">
+              <div class="lens__device lens__device--desktop"><i></i><i></i><i></i></div>
+              <div class="lens__device lens__device--tablet"></div>
+              <div class="lens__device lens__device--phone"></div>
+            </div>
+            <p class="lens__caption">The same component at 1280, 768 and 360 px — responsive by default.</p>
+          </div>
+
+          <div class="lens__panel lens__panel--mono" id="panel-test" role="tabpanel" aria-labelledby="tab-test" tabindex="0" hidden>
+            <p class="lens__command"><code>$ dotnet test --filter ContactFormTests</code></p>
+            <ol class="lens__tests">
+              <li><span class="lens__check" aria-hidden="true">✓</span> <span class="lens__test-name">Submits_form_with_valid_email</span> <span class="lens__test-time">312 ms</span></li>
+              <li><span class="lens__check" aria-hidden="true">✓</span> <span class="lens__test-name">Shows_error_when_name_is_empty</span> <span class="lens__test-time">188 ms</span></li>
+              <li><span class="lens__check" aria-hidden="true">✓</span> <span class="lens__test-name">Rejects_invalid_email_format</span> <span class="lens__test-time">201 ms</span></li>
+              <li><span class="lens__check" aria-hidden="true">✓</span> <span class="lens__test-name">Nav_links_scroll_to_sections</span> <span class="lens__test-time">156 ms</span></li>
+              <li><span class="lens__check" aria-hidden="true">✓</span> <span class="lens__test-name">Language_switch_keeps_section</span> <span class="lens__test-time">240 ms</span></li>
+            </ol>
+            <div class="lens__progress" aria-hidden="true"></div>
+            <p class="lens__summary"><strong>5 passed · 0 failed</strong> <span>Selenium · C# · NUnit</span></p>
+          </div>
+
+          <div class="lens__panel" id="panel-analyze" role="tabpanel" aria-labelledby="tab-analyze" tabindex="0" hidden>
+            <pre class="code"><code><span class="tok-k">SELECT</span> channel, <span class="tok-f">COUNT</span>(*) <span class="tok-k">AS</span> orders
+<span class="tok-k">FROM</span> sales <span class="tok-k">GROUP BY</span> channel <span class="tok-k">ORDER BY</span> orders <span class="tok-k">DESC</span>;</code></pre>
+            <p class="lens__chart-title">Online orders lead every other channel</p>
+            <table class="bar-chart">
+              <caption class="visually-hidden">Orders by channel</caption>
+              <thead class="visually-hidden">
+                <tr>
+                  <th scope="col">Channel</th>
+                  <th scope="col">Orders</th>
+                </tr>
+              </thead>
+              <tbody>
+                <!-- --share is the bar length: this row's orders as a share of the largest value -->
+                <tr class="bar-chart__row bar-chart__row--top" style="--share: 100%">
+                  <td>Online</td>
+                  <td>1,284</td>
+                </tr>
+                <tr class="bar-chart__row" style="--share: 66%">
+                  <td>Retail</td>
+                  <td>842</td>
+                </tr>
+                <tr class="bar-chart__row" style="--share: 40%">
+                  <td>Partner</td>
+                  <td>517</td>
+                </tr>
+                <tr class="bar-chart__row" style="--share: 16%">
+                  <td>Phone</td>
+                  <td>203</td>
+                </tr>
+              </tbody>
+            </table>
+            <p class="lens__note">Sample dataset · SQL → Power BI</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick facts -->
+    <section class="facts-section" aria-label="Quick facts">
+      <dl class="facts">
+        <div class="facts__item">
+          <dt>Studying</dt>
+          <dd>M.Sc. Web and Data Science</dd>
+        </div>
+        <div class="facts__item">
+          <dt>University</dt>
+          <dd>Universität Koblenz</dd>
+        </div>
+        <div class="facts__item">
+          <dt>Looking for</dt>
+          <dd>Working student · Internship · Thesis · Junior</dd>
+        </div>
+        <div class="facts__item">
+          <dt>Where</dt>
+          <dd>Worldwide · on-site, hybrid or remote</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">About</p>
+        <h2 id="about-title">Curious about how the web is built, how it breaks, and what its data says.</h2>
+      </div>
+
+      <div class="about__body" data-reveal>
+        <p>I study Web and Data Science at Universität Koblenz. My work sits where three things meet: building web applications, checking that software does what it should, and using data to answer concrete questions.</p>
+        <p>In my research practical and my seminar I focused on software quality — from how quality and security requirements show up in real GitHub pull requests to how machine learning is used to automate software testing. I'm now deepening my skills in test automation and modern frontend development.</p>
+
+        <ul class="about__cards">
+          <li class="mini-card" data-lens="build">
+            <h3>Build</h3>
+            <p>Responsive interfaces with HTML, CSS, JavaScript and React</p>
+          </li>
+          <li class="mini-card" data-lens="test">
+            <h3>Test</h3>
+            <p>Automated UI tests with Selenium (C#), Cypress next</p>
+          </li>
+          <li class="mini-card" data-lens="data">
+            <h3>Analyze</h3>
+            <p>SQL, Python and Power BI dashboards with clear KPIs</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section--band skills" id="skills" aria-labelledby="skills-title">
+      <div class="section-head section-head--split" data-reveal>
+        <div>
+          <p class="eyebrow">Skills</p>
+          <h2 id="skills-title">Three toolkits, honestly labelled</h2>
+        </div>
+        <p class="skills__legend">
+          <span class="chip">Used in projects</span>
+          <span class="chip chip--learning">Currently learning</span>
+        </p>
+      </div>
+
+      <ul class="skills__grid">
+        <li class="card skill-card" data-lens="build" data-reveal>
+          <h3>Build — frontend</h3>
+          <p>Semantic, accessible, responsive interfaces.</p>
+          <ul class="chips">
+            <li class="chip">HTML</li>
+            <li class="chip">CSS</li>
+            <li class="chip">JavaScript</li>
+            <li class="chip">Bootstrap</li>
+            <li class="chip">React</li>
+            <li class="chip">Responsive design</li>
+            <li class="chip">Git and GitHub</li>
+          </ul>
+        </li>
+        <li class="card skill-card" data-lens="test" data-reveal>
+          <h3>Test — quality assurance</h3>
+          <p>Checking that software does what it promises.</p>
+          <ul class="chips">
+            <li class="chip">Testing fundamentals</li>
+            <li class="chip">Selenium (C#)</li>
+            <li class="chip">NUnit</li>
+            <li class="chip">Test automation basics</li>
+            <li class="chip chip--learning">Cypress<span class="visually-hidden"> (currently learning)</span></li>
+          </ul>
+        </li>
+        <li class="card skill-card" data-lens="data" data-reveal>
+          <h3>Analyze — data</h3>
+          <p>Turning raw data into KPIs and clear charts.</p>
+          <ul class="chips">
+            <li class="chip">SQL</li>
+            <li class="chip">Python</li>
+            <li class="chip">Excel</li>
+            <li class="chip">Power BI</li>
+            <li class="chip">Data visualisation</li>
+            <li class="chip">KPI analysis</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Projects -->
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <div class="section-head section-head--split" data-reveal>
+        <div>
+          <p class="eyebrow">Projects</p>
+          <h2 id="projects-title">Selected work</h2>
+        </div>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" type="button" data-filter="build" aria-pressed="false">Build</button>
+          <button class="filter" type="button" data-filter="test" aria-pressed="false">Test</button>
+          <button class="filter" type="button" data-filter="data" aria-pressed="false">Analyze</button>
+        </div>
+      </div>
+
+      <!-- Announces how many projects are shown after filtering (filled in by JavaScript) -->
+      <p class="visually-hidden" aria-live="polite" data-filter-status data-one="{n} project shown" data-many="{n} projects shown"></p>
+
+      <ul class="projects__list">
+        <li class="project" data-lens="data" data-reveal>
+          <article class="card project-card">
+            <div class="project-card__visual" aria-hidden="true"><i style="--w: 40%"></i><i style="--w: 68%"></i><i style="--w: 90%"></i></div>
+            <div class="project-card__body">
+              <p class="project-card__kind"><span class="tag" data-lens="data">Analyze</span> · Workshop project</p>
+              <h3>Power BI KPI dashboard</h3>
+              <p>An interactive reporting dashboard that consolidates several data sources with SQL and turns raw data into clear KPI visuals.</p>
+              <p class="project-card__role"><strong>Role:</strong> Data preparation in SQL, dashboard and visuals in Power BI</p>
+              <ul class="tags">
+                <li>Power BI</li>
+                <li>SQL</li>
+              </ul>
+              <ul class="project-card__links">
+                <li>
+                  <a href="#">Screenshots</a>
+                  <!-- TODO: real URL -->
+                </li>
+              </ul>
+            </div>
+          </article>
+        </li>
+        <li class="project" data-lens="build data" data-reveal>
+          <article class="card project-card">
+            <div class="project-card__visual" aria-hidden="true"><i style="--w: 55%"></i><i style="--w: 80%"></i><i style="--w: 35%"></i></div>
+            <div class="project-card__body">
+              <p class="project-card__kind"><span class="tag" data-lens="build">Build</span> <span class="tag" data-lens="data">Analyze</span> · Bachelor's project</p>
+              <h3>Food ordering website with recommendations</h3>
+              <p>A PHP and MySQL web app for browsing restaurants, ordering and admin management, later extended with an SQL-based recommendation engine.</p>
+              <p class="project-card__role"><strong>Role:</strong> Web app, MySQL schema and SQL queries over order history</p>
+              <ul class="tags">
+                <li>PHP</li>
+                <li>MySQL</li>
+                <li>JavaScript</li>
+                <li>jQuery</li>
+                <li>Bootstrap</li>
+              </ul>
+              <ul class="project-card__links">
+                <li>
+                  <a href="#">Repository</a>
+                  <!-- TODO: real URL -->
+                </li>
+              </ul>
+            </div>
+          </article>
+        </li>
+        <li class="project" data-lens="build test" data-reveal>
+          <article class="card project-card">
+            <div class="project-card__visual" aria-hidden="true"><i style="--w: 100%"></i><i style="--w: 100%"></i><i style="--w: 72%"></i></div>
+            <div class="project-card__body">
+              <p class="project-card__kind"><span class="tag" data-lens="build">Build</span> <span class="tag" data-lens="test">Test</span> · Personal project</p>
+              <h3>Bilingual portfolio website (v1)</h3>
+              <p>A static, accessible EN/DE portfolio with automated end-to-end and accessibility tests and CI deployment.</p>
+              <p class="project-card__role"><strong>Role:</strong> Requirements, design, content and review; built with an AI coding assistant</p>
+              <ul class="tags">
+                <li>Astro</li>
+                <li>TypeScript</li>
+                <li>Playwright</li>
+                <li>GitHub Actions</li>
+              </ul>
+              <ul class="project-card__links">
+                <li>
+                  <a href="#">Case study</a>
+                  <!-- TODO: real URL -->
+                </li>
+                <li>
+                  <a href="#">Repository</a>
+                  <!-- TODO: real URL -->
+                </li>
+              </ul>
+            </div>
+          </article>
+        </li>
+      </ul>
+
+      <div class="more-projects" data-more-projects>
+        <h3 class="more-projects__title">More projects</h3>
+        <ul class="more-projects__list">
+          <li class="project more-project" data-lens="build">
+            <h4>Smart irrigation IoT system</h4>
+            <p>Internship prototype: Python device script, Node-RED dashboard with weather data and a mobile app.</p>
+            <ul class="tags">
+              <li>Python</li>
+              <li>Node-RED</li>
+              <li>IBM Cloud</li>
+            </ul>
+          </li>
+          <li class="project more-project" data-lens="data">
+            <h4>Café billing &amp; invoice system</h4>
+            <p>Database-backed billing; transaction records checked for consistency with SQL validation queries.</p>
+            <ul class="tags">
+              <li>SQL</li>
+            </ul>
+          </li>
+          <li class="project more-project" data-lens="test">
+            <h4>Selenium C# automation · learning</h4>
+            <p>WebDriver setup, UI interactions and first NUnit tests.</p>
+            <ul class="tags">
+              <li>C#</li>
+              <li>Selenium</li>
+              <li>NUnit</li>
+            </ul>
+          </li>
+          <li class="project more-project" data-lens="test">
+            <h4>Cypress practice · learning</h4>
+            <p>First end-to-end tests with Cypress, practising locators and test structure.</p>
+            <ul class="tags">
+              <li>Cypress</li>
+              <li>JavaScript</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Research -->
+    <section class="section section--band research" id="research" aria-labelledby="research-title">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Research and academic work</p>
+        <h2 id="research-title">Software quality, studied in depth</h2>
+      </div>
+
+      <div class="research__grid">
+        <article class="card research-card" data-lens="test" data-reveal>
+          <p class="research-card__kicker">TraceSEC research practical · Universität Koblenz · Winter 2025/26</p>
+          <h3>Software quality and regulatory compliance in AI-driven software development</h3>
+          <dl class="research-card__meta">
+            <div>
+              <dt>Question</dt>
+              <dd>How do quality and security requirements show up in real development artifacts, and how well do they match ISO/IEC 25010, EU cybersecurity law and OWASP ASVS?</dd>
+            </div>
+            <div>
+              <dt>Outcome</dt>
+              <dd>Research report (10 ECTS), grade 1.7 (German scale, 1.0 = best)</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="card research-card" data-lens="build" data-reveal>
+          <p class="research-card__kicker">Seminar · AI in Software Engineering · Summer 2026</p>
+          <h3>Machine learning techniques for automated software testing</h3>
+          <dl class="research-card__meta">
+            <div>
+              <dt>Question</dt>
+              <dd>How has machine learning been applied to automate software testing, especially test generation and prioritisation, and what does it improve in fault detection and efficiency?</dd>
+            </div>
+            <div>
+              <dt>Outcome</dt>
+              <dd>Seminar paper and presentation, grade 1.3 (German scale, 1.0 = best)</dd>
+            </div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience and education -->
+    <section class="section experience" id="experience" aria-labelledby="experience-title">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Experience and education</p>
+        <h2 id="experience-title">The path so far</h2>
+      </div>
+
+      <ol class="timeline">
+        <li class="timeline__item" data-lens="build" data-reveal>
+          <p class="timeline__meta"><span>In progress</span> · <span>Education</span></p>
+          <h3>M.Sc. Web and Data Science</h3>
+          <p class="timeline__where">Universität Koblenz, Germany</p>
+          <p>Focus: web development, data analysis and Power BI, data science, software testing and quality assurance, AI in software engineering.</p>
+        </li>
+        <li class="timeline__item" data-lens="data" data-reveal>
+          <p class="timeline__meta"><span><time datetime="2021-01">Jan 2021</time> – <time datetime="2021-04">Apr 2021</time></span> · <span>Work</span></p>
+          <h3>Frontend Developer Intern</h3>
+          <p class="timeline__where">SmartBridge (IoT on IBM Cloud) · Remote</p>
+          <p>Built responsive interfaces with HTML, CSS, JavaScript and Bootstrap; dashboard views for IoT data from IBM Cloud; checked API and sensor data in an agile team.</p>
+        </li>
+        <li class="timeline__item" data-reveal>
+          <p class="timeline__meta"><span><time datetime="2017">2017</time> – <time datetime="2021">2021</time></span> · <span>Education</span></p>
+          <h3>B.Tech. Computer Engineering</h3>
+          <p class="timeline__where">P P Savani University, Surat, India</p>
+          <p>Bachelor's project: food ordering website with an SQL-based recommendation engine.</p>
+        </li>
+        <li class="timeline__item" data-lens="test" data-reveal>
+          <p class="timeline__meta"><span>Courses</span> · <span>Training</span></p>
+          <h3>Data Analytics Workshop · JavaScript Essentials · Web Development Bootcamp</h3>
+          <p class="timeline__where">Short courses alongside my studies</p>
+          <p>Power BI and SQL; JavaScript fundamentals; Flexbox and Grid layouts.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact__glow" aria-hidden="true"></div>
+      <div class="contact__inner" data-reveal>
+        <h2 id="contact-title">Looking for a working student, intern, thesis candidate or junior? Let's talk.</h2>
+        <p>I'm open to roles anywhere in the world — on-site, hybrid or remote — in data analytics, frontend development or QA, and to Master's thesis topics in these areas.</p>
+
+        <ul class="contact__links">
+          <li>
+            <a class="button button--primary" href="mailto:">Email me</a>
+            <!-- TODO: add email address after mailto: -->
+          </li>
+          <li>
+            <a class="button button--secondary" href="#" rel="noopener">LinkedIn</a>
+            <!-- TODO: real URL -->
+          </li>
+          <li>
+            <a class="button button--secondary" href="#" rel="noopener">GitHub</a>
+            <!-- TODO: real URL -->
+          </li>
+          <li>
+            <a class="button button--secondary" href="/cv/Bhavin-Manani-CV-EN.pdf" download>Download CV</a>
+          </li>
+        </ul>
+
+        <p class="contact__languages">English (C1) · German (basic, actively learning)</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>© 2026 Bhavin Manani · Based in Koblenz, Germany</p>
+    <p>Open to work worldwide · English | Deutsch</p>
+  </footer>
+</body>
+</html>
