@@ -6,6 +6,10 @@ import { resolve } from 'node:path';
 const root = import.meta.dirname;
 
 export default defineConfig({
+  // The site is published at https://bhavinmanani.github.io/Latest-Portfolio/,
+  // so every URL needs this prefix. Vite adds it to scripts, styles and images;
+  // plain links in the HTML use the %BASE_URL% placeholder, which Vite fills in.
+  base: '/Latest-Portfolio/',
   build: {
     rolldownOptions: {
       input: {
