@@ -2,15 +2,15 @@
 <!-- Tells search engines which pages exist and that they are language versions of each other. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://bhavinmanani.github.io/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bhavinmanani.github.io/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://bhavinmanani.github.io/de/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhavinmanani.github.io/"/>
+    <loc>https://bhavinmanani.github.io/Latest-Portfolio/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhavinmanani.github.io/Latest-Portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bhavinmanani.github.io/Latest-Portfolio/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhavinmanani.github.io/Latest-Portfolio/"/>
   </url>
   <url>
-    <loc>https://bhavinmanani.github.io/de/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://bhavinmanani.github.io/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://bhavinmanani.github.io/de/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhavinmanani.github.io/"/>
+    <loc>https://bhavinmanani.github.io/Latest-Portfolio/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhavinmanani.github.io/Latest-Portfolio/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bhavinmanani.github.io/Latest-Portfolio/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bhavinmanani.github.io/Latest-Portfolio/"/>
   </url>
 </urlset>
