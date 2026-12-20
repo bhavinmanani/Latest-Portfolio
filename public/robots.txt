@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://bhavinmanani.github.io/sitemap.xml
