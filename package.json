@@ -1,0 +1,16 @@
+{
+  "name": "bhavin-manani-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio of Bhavin Manani (EN/DE)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "author": "Bhavin Manani",
+  "type": "module",
+  "devDependencies": {
+    "vite": "^8.4.4"
+  },
+  "private": true
+}
