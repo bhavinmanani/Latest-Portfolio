@@ -1,0 +1,281 @@
+/* The lens card in the hero: three tabs, each showing one kind of work. */
+.lens {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  background: rgba(13, 17, 27, 0.92);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
+}
+
+.lens__bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+.lens__dots {
+  display: flex;
+  gap: 6px;
+  margin-right: 8px;
+}
+
+.lens__dots i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--dot-strong);
+}
+
+.lens__tabs {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 12px;
+  background: var(--ink);
+}
+
+.lens__tab {
+  height: 40px;
+  padding: 0 16px;
+  border-radius: 9px;
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 0.875rem;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.lens__tab:hover {
+  color: var(--text);
+}
+
+.lens__tab[aria-selected="true"] {
+  background: var(--lens);
+  color: var(--ink);
+}
+
+.lens__filename {
+  margin-left: auto;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+}
+
+.lens__panel {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-height: 380px;
+  padding: 22px 24px;
+}
+
+.lens__panel:focus-visible {
+  outline-offset: -4px;
+}
+
+/* Code blocks with simple colour tokens */
+.code {
+  color: var(--soft);
+  font-size: 0.875rem;
+  line-height: 1.75;
+  white-space: pre-wrap;
+}
+
+.tok-k { color: var(--code-keyword); }
+.tok-f { color: var(--build); }
+.tok-t { color: var(--data); }
+.tok-s { color: var(--test); }
+
+/* Build: three mock screens */
+.lens__devices {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.lens__device {
+  flex: 1;
+  height: 58px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--raised);
+}
+
+.lens__device--desktop {
+  flex: 3;
+  height: 92px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+}
+
+.lens__device--desktop i {
+  width: 85%;
+  height: 8px;
+  border-radius: 4px;
+  background: var(--dot-strong);
+}
+
+.lens__device--desktop i:first-child {
+  width: 60%;
+  height: 10px;
+  background: var(--build);
+}
+
+.lens__device--desktop i:last-child {
+  width: 40%;
+}
+
+.lens__device--tablet {
+  flex: 2;
+  height: 74px;
+}
+
+.lens__caption,
+.lens__note {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+/* Test: a test-runner log */
+.lens__panel--mono {
+  gap: 14px;
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+
+.lens__command {
+  color: var(--muted);
+}
+
+.lens__tests {
+  display: grid;
+  gap: 14px;
+}
+
+.lens__tests li {
+  display: flex;
+  gap: 12px;
+  color: var(--soft);
+}
+
+.lens__check {
+  color: var(--test);
+}
+
+.lens__test-name {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.lens__test-time {
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.lens__progress {
+  height: 8px;
+  margin-top: 8px;
+  border-radius: 4px;
+  background: var(--test);
+}
+
+.lens__summary {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--muted);
+}
+
+.lens__summary strong {
+  color: var(--test);
+}
+
+/* Analyze: a real <table>, drawn as a bar chart */
+.lens__chart-title {
+  margin-top: 4px;
+  color: var(--heading);
+  font-weight: 600;
+  font-size: 1.0625rem;
+}
+
+.bar-chart {
+  width: 100%;
+  font-size: 0.875rem;
+}
+
+.bar-chart tbody {
+  display: grid;
+  gap: 12px;
+}
+
+.bar-chart__row {
+  --bar: var(--data-dim);
+  display: grid;
+  grid-template-columns: 90px minmax(0, 1fr) 52px;
+  align-items: center;
+  gap: 12px;
+}
+
+.bar-chart__row--top {
+  --bar: var(--data);
+}
+
+.bar-chart__row td:first-child {
+  grid-column: 1;
+  color: var(--body);
+}
+
+.bar-chart__row td:last-child {
+  grid-column: 3;
+  color: var(--muted);
+  text-align: right;
+}
+
+/* the bar itself: a pseudo-element in the middle column, as long as --share */
+.bar-chart__row::before {
+  content: "";
+  grid-column: 2;
+  grid-row: 1;
+  height: 14px;
+  border-radius: 4px;
+  background:
+    linear-gradient(var(--bar), var(--bar)) left / var(--share, 0%) 100% no-repeat,
+    var(--raised);
+}
+
+@media (max-width: 520px) {
+  .lens__dots,
+  .lens__filename {
+    display: none;
+  }
+
+  .lens__tabs {
+    flex: 1;
+  }
+
+  .lens__tab {
+    flex: 1;
+    height: 44px;
+    padding: 0 8px;
+  }
+
+  .lens__panel {
+    min-height: 0;
+    padding: 18px;
+  }
+
+  .code {
+    font-size: 0.8125rem;
+  }
+
+  .bar-chart__row {
+    grid-template-columns: 64px minmax(0, 1fr) 48px;
+  }
+}

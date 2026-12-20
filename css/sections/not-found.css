@@ -1,0 +1,33 @@
+/* 404 page */
+.not-found {
+  display: grid;
+  place-content: center;
+  gap: 20px;
+  min-height: 100vh;
+  padding-block: 64px;
+  text-align: center;
+  background-image: radial-gradient(var(--dot) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.not-found__code {
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.9375rem;
+}
+
+.not-found h1 {
+  font-size: var(--step-h2);
+}
+
+.not-found p {
+  color: var(--body);
+}
+
+.not-found__links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 8px;
+}

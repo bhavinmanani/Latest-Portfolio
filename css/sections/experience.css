@@ -1,0 +1,51 @@
+/* Timeline: a vertical line with a coloured dot per entry. */
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  padding-left: 28px;
+  border-left: 2px solid var(--line);
+}
+
+.timeline__item {
+  position: relative;
+}
+
+/* entries without a lens (the bachelor's degree) get a neutral dot */
+.timeline__item:not([data-lens]) {
+  --lens: var(--muted);
+}
+
+/* the dot sits centred on the line: 28px padding + 1px (half the 2px line) + 8px (half the dot) = 37px */
+.timeline__item::before {
+  content: "";
+  position: absolute;
+  top: 6px;
+  left: -37px;
+  width: 16px;
+  height: 16px;
+  border: 3px solid var(--lens);
+  border-radius: 50%;
+  background: var(--ink);
+}
+
+.timeline__meta {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.timeline__item h3 {
+  margin: 4px 0 2px;
+  font-size: 1.3125rem;
+}
+
+.timeline__where {
+  margin-bottom: 6px;
+  color: var(--soft);
+  font-size: 0.9375rem;
+}
+
+.timeline__item > p:last-child {
+  color: var(--body);
+  font-size: 0.9375rem;
+}

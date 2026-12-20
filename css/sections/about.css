@@ -1,0 +1,33 @@
+/* About: story on the right, three small lens cards under it. */
+.about__body {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  color: var(--body);
+  font-size: 1.0625rem;
+}
+
+.about__cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.mini-card {
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--surface);
+}
+
+.mini-card h3 {
+  color: var(--lens);
+  font-size: 1rem;
+  letter-spacing: 0;
+}
+
+.mini-card p {
+  color: var(--text);
+  font-size: 0.9375rem;
+}

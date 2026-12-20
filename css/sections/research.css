@@ -1,0 +1,52 @@
+/* Research and academic work. */
+.research__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr));
+  gap: 22px;
+}
+
+.research-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: clamp(22px, 3vw, 30px);
+  border-radius: var(--radius-l);
+}
+
+.research-card__kicker {
+  color: var(--lens);
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.research-card h3 {
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
+.research-card__meta {
+  display: grid;
+  gap: 10px;
+  font-size: 0.9375rem;
+}
+
+.research-card__meta div {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 16px;
+}
+
+.research-card__meta dt {
+  color: var(--muted);
+}
+
+.research-card__meta dd {
+  color: var(--soft);
+}
+
+@media (max-width: 480px) {
+  .research-card__meta div {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}

@@ -1,0 +1,30 @@
+/*
+  Entry stylesheet.
+  Vite merges these @imports into one file when it builds the site.
+  Order matters: later files build on earlier ones (tokens → reset → components → sections).
+*/
+@import "./base/fonts.css";
+@import "./base/tokens.css";
+@import "./base/reset.css";
+@import "./base/typography.css";
+@import "./layout.css";
+
+@import "./components/button.css";
+@import "./components/chip.css";
+@import "./components/card.css";
+
+@import "./sections/header.css";
+@import "./sections/hero.css";
+@import "./sections/lens.css";
+@import "./sections/facts.css";
+@import "./sections/about.css";
+@import "./sections/skills.css";
+@import "./sections/projects.css";
+@import "./sections/research.css";
+@import "./sections/experience.css";
+@import "./sections/contact.css";
+@import "./sections/footer.css";
+@import "./sections/not-found.css";
+
+@import "./utilities.css";
+@import "./motion.css";

@@ -1,0 +1,179 @@
+/* Projects: filter, featured cards and a compact "More projects" list. */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 5px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+}
+
+.filter {
+  --filter-colour: var(--text);
+  height: 40px;
+  padding: 0 16px;
+  border-radius: 9px;
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 0.875rem;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.filter[data-filter="build"] { --filter-colour: var(--build); }
+.filter[data-filter="test"]  { --filter-colour: var(--test); }
+.filter[data-filter="data"]  { --filter-colour: var(--data); }
+
+.filter:hover {
+  color: var(--text);
+}
+
+.filter[aria-pressed="true"] {
+  background: var(--filter-colour);
+  color: var(--ink);
+}
+
+.projects__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr));
+  gap: 22px;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border-radius: var(--radius-l);
+  transition: transform 0.25s var(--ease), border-color 0.25s;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--line-strong);
+}
+
+/* decorative header: tinted gradient with three bars (--w is set in the HTML) */
+.project-card__visual {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 8px;
+  height: 160px;
+  padding: 22px;
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(160deg, var(--tint), var(--surface));
+}
+
+.project-card__visual i {
+  width: var(--w);
+  height: 12px;
+  border-radius: 4px;
+  background: var(--lens);
+  opacity: 0.85;
+}
+
+.project-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 12px;
+  padding: 22px;
+}
+
+.project-card__kind {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+
+.project-card h3 {
+  font-size: 1.3125rem;
+}
+
+.project-card__body > p:not([class]) {
+  color: var(--body);
+  font-size: 0.9375rem;
+}
+
+.project-card__role {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.project-card__role strong {
+  color: var(--soft);
+}
+
+.project-card__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: auto;
+  padding-top: 8px;
+  font-weight: 600;
+  font-size: 0.9375rem;
+}
+
+.project-card__links a {
+  color: var(--lens);
+  text-decoration: none;
+}
+
+.project-card__links a:hover {
+  text-decoration: underline;
+}
+
+/* the arrow is decoration only; the text after "/" is what screen readers get (nothing) */
+.project-card__links a::after {
+  content: " ↗";
+  content: " ↗" / "";
+}
+
+.more-projects__title {
+  margin-bottom: 8px;
+  font-size: 1.25rem;
+}
+
+.more-project {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 20px;
+  padding: 16px 0;
+  border-top: 1px solid var(--line-soft);
+}
+
+.more-project::before {
+  content: "";
+  flex: none;
+  align-self: center;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--lens);
+}
+
+.more-project h4 {
+  flex: 1 1 240px;
+}
+
+.more-project p {
+  flex: 2 1 360px;
+  color: var(--body);
+  font-size: 0.9375rem;
+}
+
+.more-project .tags {
+  flex: 1 1 200px;
+  justify-content: flex-end;
+}
+
+@media (max-width: 700px) {
+  .more-project .tags {
+    justify-content: flex-start;
+  }
+}

@@ -1,0 +1,56 @@
+/* Closing call to action on a dot-grid background. */
+.contact {
+  position: relative;
+  overflow: hidden;
+  padding-block: clamp(72px, 9vw, 136px);
+  border-top: 1px solid var(--line-soft);
+  background-image: radial-gradient(var(--dot) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.contact__glow {
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  width: 900px;
+  height: 600px;
+  margin-left: -450px;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--glow) 0%, rgba(5, 7, 13, 0) 65%);
+  pointer-events: none;
+}
+
+.contact__inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  max-width: 860px;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: clamp(2.125rem, 1.5rem + 2vw, 3.375rem);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+
+.contact__inner > p:not([class]) {
+  max-width: 660px;
+  color: var(--body);
+  font-size: 1.125rem;
+}
+
+.contact__links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.contact__languages {
+  color: var(--muted);
+  font-size: 0.9375rem;
+}

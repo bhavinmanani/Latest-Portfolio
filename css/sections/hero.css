@@ -1,0 +1,123 @@
+/* Hero: text on the left, lens card on the right, contour lines behind. */
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding-block: clamp(48px, 7vw, 104px) clamp(56px, 7vw, 96px);
+}
+
+/* The canvas that js/modules/contour.js draws on. The mask fades it out at the edges. */
+.hero__field {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  -webkit-mask-image: radial-gradient(130% 100% at 62% 45%, #000 40%, transparent 88%);
+  mask-image: radial-gradient(130% 100% at 62% 45%, #000 40%, transparent 88%);
+}
+
+.hero__glow {
+  position: absolute;
+  top: 40px;
+  right: -160px;
+  width: 720px;
+  height: 720px;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--glow) 0%, rgba(5, 7, 13, 0) 62%);
+  pointer-events: none;
+}
+
+.hero__inner {
+  position: relative; /* sits above the canvas */
+  display: grid;
+  gap: 56px;
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .hero__inner {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  }
+}
+
+.hero__content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.hero__identity {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.hero__photo {
+  flex: none;
+  width: 72px;
+  height: 72px;
+  border: 2px solid var(--accent);
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--raised);
+  transition: border-color 0.3s;
+}
+
+.hero__identity-text {
+  line-height: 1.35;
+}
+
+.hero__name {
+  font-weight: 600;
+}
+
+.hero__degree {
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.hero__title {
+  font-size: var(--step-h1);
+  line-height: 1.06;
+  letter-spacing: -0.02em;
+}
+
+/* "work" and "data": a lime underline instead of the default yellow highlight */
+.hero__mark {
+  background: none;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--test);
+  text-decoration-thickness: 0.11em;
+  text-underline-offset: 0.14em;
+  text-decoration-skip-ink: none;
+}
+
+.hero__intro {
+  max-width: 36rem;
+  color: var(--body);
+  font-size: 1.125rem;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hero__availability {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.status-dot {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--test);
+  box-shadow: 0 0 0 4px rgba(212, 255, 36, 0.18);
+}

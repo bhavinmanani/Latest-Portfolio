@@ -1,0 +1,23 @@
+/* Quick facts strip under the hero. */
+.facts-section {
+  padding-block: 28px;
+  border-block: 1px solid var(--line-soft);
+  background: var(--band);
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+.facts dt {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.facts dd {
+  font-weight: 600;
+  font-size: 1.1875rem;
+  line-height: 1.35;
+}
