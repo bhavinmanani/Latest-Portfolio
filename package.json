@@ -5,11 +5,13 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "check": "html-validate index.html de/index.html 404.html"
   },
   "author": "Bhavin Manani",
   "type": "module",
   "devDependencies": {
+    "html-validate": "^9.7.2",
     "vite": "^8.4.4"
   },
   "private": true
