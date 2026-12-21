@@ -11,10 +11,11 @@ Plain HTML, CSS and JavaScript, built with [Vite](https://vite.dev) and publishe
 Needs [Node.js](https://nodejs.org) 20.19 or newer.
 
 ```bash
-npm install      # once: installs Vite
+npm install      # once: installs Vite and the HTML validator
 npm run dev      # local server with live reload: http://localhost:5173/Latest-Portfolio/
 npm run build    # builds the final site into dist/
 npm run preview  # serves dist/ to check the build
+npm run check    # checks the HTML of all pages for errors
 ```
 
 ## How the project is organised
@@ -68,7 +69,8 @@ which is what lets the language switch keep your place.
 Search the HTML for `TODO`:
 
 - [ ] Email address after `mailto:` (contact section, both pages)
-- [ ] LinkedIn and GitHub URLs (contact section, both pages)
+- [ ] LinkedIn URL (contact section, both pages)
+- [x] GitHub URL
 - [ ] CV PDFs: `public/cv/Bhavin-Manani-CV-EN.pdf` and `public/cv/Bhavin-Manani-CV-DE.pdf`
 - [ ] Project links: Power BI screenshots, food-ordering repository, v1 case study and repository
 
@@ -84,7 +86,7 @@ The v1 portfolio stays at https://bhavinmanani.github.io/ — this repository do
 
 ## Checks run on this version
 
-- HTML validator (html-validate): 0 errors on all pages
+- HTML validator: `npm run check` (rules in `.htmlvalidate.json`), 0 errors on all pages. It also runs on every deploy, and a page with errors is not published.
 - Lighthouse (mobile, production build): 100 for accessibility, best practices and SEO on both pages; performance 100 on repeat runs
-- Keyboard: skip link, menu (Escape closes it), lens tabs (← → Home End), filter buttons
+- Keyboard: skip link, menu (Escape closes it), lens tabs (← → Home End), filter buttons, code samples (focusable, scroll sideways on small screens)
 - No horizontal scrolling at 375 px wide
