@@ -1,7 +1,8 @@
 /* Closing call to action on a dot-grid background. */
 .contact {
   position: relative;
-  overflow: hidden;
+  /* clip (not hidden): hides the glow without making the section scrollable */
+  overflow: clip;
   padding-block: clamp(72px, 9vw, 136px);
   border-top: 1px solid var(--line-soft);
   background-image: radial-gradient(var(--dot) 1px, transparent 1px);

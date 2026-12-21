@@ -1,7 +1,8 @@
 /* Hero: text on the left, lens card on the right, contour lines behind. */
 .hero {
   position: relative;
-  overflow: hidden;
+  /* clip (not hidden): hides the glow without making the section scrollable */
+  overflow: clip;
   padding-block: clamp(48px, 7vw, 104px) clamp(56px, 7vw, 96px);
 }
 

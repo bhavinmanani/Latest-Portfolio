@@ -75,12 +75,22 @@
   outline-offset: -4px;
 }
 
-/* Code blocks with simple colour tokens */
+/* Code blocks with simple colour tokens.
+   Lines never wrap (wrapping breaks the indentation); on narrow screens
+   the block scrolls sideways instead. tabindex="0" in the HTML lets
+   keyboard users focus it and scroll with the arrow keys. */
 .code {
+  overflow-x: auto;
   color: var(--soft);
   font-size: 0.875rem;
   line-height: 1.75;
-  white-space: pre-wrap;
+  white-space: pre;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-strong) transparent;
+}
+
+.code:focus-visible {
+  outline-offset: 4px;
 }
 
 .tok-k { color: var(--code-keyword); }

@@ -145,7 +145,7 @@
           </div>
 
           <div class="lens__panel" id="panel-build" role="tabpanel" aria-labelledby="tab-build" tabindex="0">
-            <pre class="code"><code><span class="tok-k">export function</span> <span class="tok-f">ProjectCard</span>({ title, stack }) {
+            <pre class="code" tabindex="0"><code><span class="tok-k">export function</span> <span class="tok-f">ProjectCard</span>({ title, stack }) {
   <span class="tok-k">return</span> (
     &lt;<span class="tok-t">article</span> className=<span class="tok-s">"card"</span>&gt;
       &lt;<span class="tok-t">h3</span>&gt;{title}&lt;/<span class="tok-t">h3</span>&gt;
@@ -175,7 +175,7 @@
           </div>
 
           <div class="lens__panel" id="panel-analyze" role="tabpanel" aria-labelledby="tab-analyze" tabindex="0" hidden>
-            <pre class="code"><code><span class="tok-k">SELECT</span> channel, <span class="tok-f">COUNT</span>(*) <span class="tok-k">AS</span> orders
+            <pre class="code" tabindex="0"><code><span class="tok-k">SELECT</span> channel, <span class="tok-f">COUNT</span>(*) <span class="tok-k">AS</span> orders
 <span class="tok-k">FROM</span> sales <span class="tok-k">GROUP BY</span> channel <span class="tok-k">ORDER BY</span> orders <span class="tok-k">DESC</span>;</code></pre>
             <p class="lens__chart-title">Online-Bestellungen liegen vor allen anderen Kanälen</p>
             <table class="bar-chart">
